@@ -1,8 +1,8 @@
-# Programming Languages
+## Programming Languages
 * HTML
 * CSS
 * Javascript
 * Java
-#Frameworks
+## Frameworks
 * SpringBoot
 * Thymeleaf
